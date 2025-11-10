@@ -24,6 +24,11 @@ cd iot-data-analysis
 pip install -r requirements.txt
 streamlit run app.py
 
+
+## 🌐 Live Demo
+[View on Streamlit Cloud](https://iot-data-analysis-agalwauclsq3spfat5citm.streamlit.app/)
+
+
 ## 🧠 Author
 **Chethanraj B R**  
 📍 Bengaluru, India  
